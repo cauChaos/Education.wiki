@@ -69,7 +69,7 @@
 
 # 4주차 : 기초 자료구조
 
--  Stack
+- Stack
 
   Stack Function
 
