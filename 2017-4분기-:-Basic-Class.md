@@ -6,7 +6,7 @@
 
 - Management
 
-  Mugeun Ji
+  Mugeun Ji 14
 
 
 # 1주차 : 포인터와 배열
