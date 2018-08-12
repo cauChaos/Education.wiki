@@ -1,4 +1,4 @@
-Advanced Class
+# Advanced Class
 
 - Host
 
@@ -6,7 +6,7 @@ Advanced Class
 
 - Management
 
-  Jaemin Han
+  Jaemin Han 16
 
 
 
