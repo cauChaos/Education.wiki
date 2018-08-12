@@ -6,7 +6,7 @@ Advanced Class
 
 - Management
 
-  Inseo Park
+  Inseo Park 15
 
 
 
