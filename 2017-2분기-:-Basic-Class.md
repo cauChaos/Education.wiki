@@ -6,7 +6,7 @@
 
 - Management
 
-  Inseo Park
+  Inseo Park 15
 
 
 
