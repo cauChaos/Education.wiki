@@ -1,4 +1,4 @@
-# 두 번째 교실
+# Second Class
 
 - Host
 
