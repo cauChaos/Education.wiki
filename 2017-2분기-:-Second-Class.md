@@ -1,4 +1,4 @@
-# Basic Class
+# Second Class
 
 - Host
 
@@ -6,7 +6,7 @@
 
 - Management
 
-  Inseo Park 15
+  15 박인서
 
 
 
