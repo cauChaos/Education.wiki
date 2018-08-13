@@ -1,4 +1,4 @@
-# Basic Class
+# Second Class
 
 - Host
 
@@ -6,7 +6,7 @@
 
 - Management
 
-  Junsuk Oh 17
+  17 오준석
 
 
 
