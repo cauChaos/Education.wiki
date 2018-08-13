@@ -1,4 +1,4 @@
-# Basic Class
+# Second Class
 
 - Host
 
@@ -6,7 +6,7 @@
 
 - Management
 
-  Mugeun Ji 14
+  14 지무근
 
 
 # 1주차 : 포인터와 배열
