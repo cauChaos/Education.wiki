@@ -1,4 +1,4 @@
-# STUDY
+# STUDY NORMAL
 
 스터디 장
 
